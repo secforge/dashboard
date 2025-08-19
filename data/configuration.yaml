@@ -1,0 +1,15 @@
+oidc:
+  issuer: "https://your-oidc-provider/issuer-endpoint"
+  clientId: "your-client-id"
+  clientSecret: "your-client-secret"
+  logoutRedirectUri: "https://your-oidc-provider/logout?post_logout_redirect_uri={REDIRECT_URI}"
+
+server:
+  port: 443
+  baseUrl: "https://your-domain"
+  sessionSecret: "your-session-secret"
+  shuffleMode: "private_first"  # Options: "none", "all", "private_first"
+  secureCookies: true  # Set to false for HTTP, true for HTTPS (auto-detected from ssl section if not set)
+  ssl:
+    keyFile: "data/ssl.key"
+    certFile: "data/ssl.crt"

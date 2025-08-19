@@ -1,0 +1,5 @@
+.*
+node_modules
+data/
+development/
+README.md

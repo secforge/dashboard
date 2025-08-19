@@ -1,0 +1,3 @@
+node_modules/
+development/server.log
+development/server.pid

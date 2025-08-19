@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects - My Dashboard</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="header">
+        <div style="height: 44px; width: auto; border: 2px solid #333; display: inline-flex; align-items: center; justify-content: center; padding: 8px 16px; background-color: #f0f0f0; font-family: Arial, sans-serif; font-weight: bold; color: #333;">logo</div>
+        <div class="user-info">
+            <span><%= displayName %></span>
+            <a href="/logout" class="logout-btn">Logout</a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <h1 class="page-title">All Projects</h1>
+        
+        <% if (projects && projects.length > 0) { %>
+            <div class="projects-grid">
+                <% projects.forEach(project => { %>
+                    <div class="project-card <%= project.private ? 'private' : 'public' %>">
+                        <div class="project-image">
+                            <% if (!project.private) { %>
+                                <img src="<%= project.screenshot %>" alt="<%= project.title %>" onerror="this.style.display='none'">
+                            <% } else { %>
+                                <a href="<%= project.link %>" target="_blank">
+                                    <img src="<%= project.screenshot %>" alt="<%= project.title %>" onerror="this.style.display='none'">
+                                </a>
+                            <% } %>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title"><%= project.title %></h3>
+                            <p class="project-description"><%= project.description %></p>
+                            <% if (!project.private) { %>
+                                <div class="public-message">Access to this project must be requested.</div>
+                            <% } else { %>
+                                <a href="<%= project.link %>" class="project-link" target="_blank">Go to project</a>
+                            <% } %>
+                        </div>
+                    </div>
+                <% }); %>
+            </div>
+        <% } else { %>
+            <div class="error">No projects found.</div>
+        <% } %>
+    </div>
+</body>
+</html>

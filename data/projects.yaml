@@ -1,0 +1,117 @@
+projects:
+  - public_groups: []
+    public:
+      title: "TikTok"
+      description: "Short-form video platform where users create and discover entertaining content through creative videos, viral challenges, trending sounds, and algorithmic recommendations. The app features powerful editing tools, effects, filters, and music integration, enabling users to produce engaging content that can reach massive audiences, with videos ranging from comedy sketches and dance challenges to educational content and artistic expressions."
+      screenshot: "screenshots/tiktok.png"
+    private_groups: ["/testing"]
+    private:
+      link: "https://www.tiktok.com"
+
+  - public_groups: ["/testing"]
+    public:
+      title: "Amazon"
+      description: "World's largest online marketplace and cloud computing provider."
+      screenshot: "screenshots/amazon.png"
+    private_groups: []
+    private:
+      link: "https://www.amazon.com"
+
+  - public_groups: []
+    public:
+      title: "Instagram"
+      description: "Visual social media platform focused on photo and video sharing, stories, reels, and creative content discovery. Users can apply filters, share moments through stories that disappear after 24 hours, create short-form videos with music and effects, follow influencers and brands, shop directly through posts, and engage with a global community through likes, comments, and direct messaging features."
+      screenshot: "screenshots/instagram.png"
+    private_groups: ["/testing"]
+    private:
+      link: "https://www.instagram.com"
+
+  - public_groups: []
+    public:
+      title: "LinkedIn"
+      description: "Professional networking platform for career development and business connections."
+      screenshot: "screenshots/linkedin.png"
+    private_groups: ["/testing"]
+    private:
+      link: "https://www.linkedin.com"
+
+  - public_groups: ["/testing"]
+    public:
+      title: "Google Search"
+      description: "The world's most popular search engine providing instant access to information across the web. With advanced algorithms and machine learning, Google delivers relevant results from billions of web pages, images, videos, news articles, and scholarly content. Features include voice search, image search, real-time translations, local business information, shopping results, and personalized recommendations based on user preferences and search history."
+      screenshot: "screenshots/google.png"
+    private_groups: []
+    private:
+      link: "https://www.google.com"
+
+  - public_groups: []
+    public:
+      title: "Discord"
+      description: "All-in-one communication platform for gaming communities and friend groups, featuring voice and video chat, text messaging, and screen sharing."
+      screenshot: "screenshots/discord.png"
+    private_groups: ["/testing"]
+    private:
+      link: "https://discord.com"
+
+  - public_groups: ["/testing"]
+    public:
+      title: "Netflix"
+      description: "Premier streaming service offering thousands of movies, TV series, documentaries, and original content across multiple genres and languages. With personalized recommendations, offline viewing capabilities, multiple user profiles, and content available in 4K quality, Netflix has revolutionized entertainment consumption, producing award-winning original series and films while providing access to a vast library of international content from studios worldwide."
+      screenshot: "screenshots/netflix.png"
+    private_groups: []
+    private:
+      link: "https://www.netflix.com"
+
+  - public_groups: ["/testing"]
+    public:
+      title: "YouTube"
+      description: "Global video platform for creators and viewers."
+      screenshot: "screenshots/youtube.png"
+    private_groups: []
+    private:
+      link: "https://www.youtube.com"
+
+  - public_groups: []
+    public:
+      title: "Facebook"
+      description: "Social networking platform connecting billions of users globally."
+      screenshot: "screenshots/facebook.png"
+    private_groups: []
+    private:
+      link: "https://www.facebook.com"
+
+  - public_groups: ["/testing"]
+    public:
+      title: "Stack Overflow"
+      description: "Programming Q&A platform for developers and coding solutions."
+      screenshot: "screenshots/stackoverflow.png"
+    private_groups: []
+    private:
+      link: "https://stackoverflow.com"
+
+  - public_groups: []
+    public:
+      title: "X (Twitter)"
+      description: "Real-time social networking platform for sharing thoughts, breaking news, and engaging in global conversations. Users can post tweets, share media, follow trending topics, participate in discussions, and connect with people worldwide. The platform serves as a vital source for instant news updates, political discourse, entertainment content, and professional networking, influencing public opinion and facilitating rapid information dissemination across diverse communities and interest groups."
+      screenshot: "screenshots/twitter.png"
+    private_groups: []
+    private:
+      link: "https://x.com"
+
+  - public_groups: []
+    public:
+      title: "Wikipedia"
+      description: "Free collaborative encyclopedia containing over 60 million articles across hundreds of languages, maintained by volunteer editors worldwide. This comprehensive knowledge base covers virtually every topic imaginable, from historical events and scientific discoveries to pop culture and current affairs, providing reliable, cited information accessible to anyone with an internet connection."
+      screenshot: "screenshots/wikipedia.png"
+    private_groups: ["/testing"]
+    private:
+      link: "https://www.wikipedia.org"
+
+  - public_groups: []
+    public:
+      title: "GitHub"
+      description: "Leading software development platform used by millions of developers worldwide."
+      screenshot: "screenshots/github.png"
+    private_groups: ["/testing"]
+    private:
+      link: "https://github.com"
